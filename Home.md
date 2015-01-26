@@ -6,3 +6,4 @@ En el estan definidas las siguientes 4 clases:
  * **Person**: cada uno de las personas que pujan en las subastas
  * **Bid**: representa cada puja realizada en la subasta
 
+
